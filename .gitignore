@@ -1,0 +1,49 @@
+# Expo
+.expo/
+.expo-shared/
+.expo/*
+web-build/
+
+# React Native / Expo builds
+android/
+ios/
+
+# Node
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# Build and output folders
+dist/
+build/
+.out/
+
+# Firebase
+.firebase/
+firebase-debug.log
+firestore-debug.log
+firebase.json
+
+# Environment files
+.env
+.env.*
+*.env
+
+# Typescript cache
+*.tsbuildinfo
+
+# Metro bundler cache
+.metro-cache/
+.cache/
+
+# VS Code
+.vscode/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+.logs/
